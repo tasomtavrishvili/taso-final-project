@@ -1,0 +1,522 @@
+:root {
+  --cream: #F7F3EA;
+  --cream-dark: #EFE7D8;
+  --green: #4A6B4A;
+  --green-dark: #3A5440;
+  --sage: #8FAE8F;
+  --ink: #2F3B2F;
+  --muted: #6B7362;
+}
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Noto Sans Georgian', sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: 'Noto Serif Georgian', serif;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+h1 { font-size: 34px; margin-bottom: 16px; }
+h2 { font-size: 26px; margin-bottom: 16px; }
+h3 { font-size: 18px; margin-bottom: 8px; }
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background: var(--green);
+  color: var(--cream);
+  text-decoration: none;
+  border-radius: 3px;
+  border: none;
+  font-family: inherit;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--green-dark);
+}
+
+/* --- Header --- */
+.header {
+  background: var(--green-dark);
+  color: var(--cream);
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.header-logo {
+  display: flex;
+  flex-direction: column;
+  color: var(--cream);
+  text-decoration: none;
+  line-height: 1.2;
+}
+
+.brand-name {
+  font-family: 'Noto Sans Georgian', sans-serif;
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.brand-description {
+  font-size: 13px;
+  font-weight: 400;
+  margin-top: 6px;
+  letter-spacing: 1px;
+}
+
+.header-info {
+  display: flex;
+  gap: 6px;
+  flex-direction: column;
+  text-align: right;
+  font-size: 13px;
+}
+
+/* --- Navbar --- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 16px 24px;
+  background: var(--cream);
+  border-bottom: 1px solid var(--cream-dark);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 28px;
+}
+
+.navbar a {
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.navbar a:hover {
+  color: var(--green);
+}
+
+.navbar-cta {
+  padding: 10px 20px;
+  background: var(--green);
+  color: var(--cream) !important;
+  border-radius: 3px;
+  font-size: 14px;
+}
+
+.navbar-burger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+}
+
+.navbar-burger span {
+  width: 24px;
+  height: 2px;
+  background: var(--ink);
+}
+
+.navbar-mobile {
+  display: none;
+}
+
+/* --- Home / Hero --- */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 56px 24px;
+}
+
+.hero img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.hero-text p {
+  color: var(--muted);
+  margin-bottom: 24px;
+  max-width: 460px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  padding: 8px 0 40px;
+}
+
+.features p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* პოპულარული პროცედურები — სია ბარათების ნაცვლად */
+.popular {
+  padding-bottom: 40px;
+}
+
+.popular ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 48px;
+}
+
+.popular li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--cream-dark);
+}
+
+.popular li span {
+  color: var(--green);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* --- CTA ბლოკი --- */
+.cta {
+  text-align: center;
+  background: var(--cream-dark);
+  padding: 40px 24px;
+  border-radius: 4px;
+}
+
+.cta p {
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+/* --- About --- */
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 56px 24px;
+}
+
+.about img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.about-text p {
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.values {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.values p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* --- Services --- */
+.page-title {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 56px 24px 24px;
+  text-align: center;
+}
+
+.page-title p {
+  color: var(--muted);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  padding-bottom: 40px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--cream-dark);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card h2, .card p {
+  padding: 0 20px;
+}
+
+.card h2 {
+  font-size: 18px;
+  margin-top: 16px;
+  margin-bottom: 8px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.card-price {
+  color: var(--green);
+  font-weight: 500;
+  padding-bottom: 20px;
+  margin-bottom: 0;
+}
+
+/* --- Contact --- */
+.contact {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 48px;
+  padding-top: 56px;
+}
+
+.contact-info p {
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.contact-form h2 {
+  margin-bottom: 8px;
+}
+
+.form-note {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.form-field {
+  margin-bottom: 20px;
+}
+
+.form-field label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.form-field input,
+.form-field select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--cream-dark);
+  border-radius: 3px;
+  background: #fff;
+  font-family: inherit;
+  font-size: 15px;
+  color: var(--ink);
+}
+
+.form-field input:focus,
+.form-field select:focus {
+  outline: none;
+  border-color: var(--green);
+}
+
+.form-error {
+  color: #B0483F;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.form-success {
+  background: var(--cream-dark);
+  border-left: 3px solid var(--green);
+  padding: 16px;
+  border-radius: 3px;
+}
+
+/* --- Footer --- */
+.footer {
+  background: var(--green-dark);
+  color: var(--cream);
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 40px;
+  padding: 48px 24px 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer p.footer-logo {
+  font-family: 'Noto Serif Georgian', serif;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.footer p {
+  font-size: 14px;
+  color: var(--cream);
+  opacity: 0.85;
+  margin-bottom: 6px;
+}
+
+.footer a {
+  display: block;
+  color: var(--cream);
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 6px;
+  opacity: 0.85;
+}
+
+.footer a:hover {
+  opacity: 1;
+}
+
+.footer p.footer-heading {
+  font-family: 'Noto Serif Georgian', serif;
+  font-size: 16px;
+  opacity: 1;
+  margin-bottom: 12px;
+}
+
+.footer p.footer-note {
+  grid-column: 1 / -1;
+  border-top: 1px solid rgba(247, 243, 234, 0.2);
+  padding-top: 16px;
+  font-size: 13px;
+  opacity: 0.6;
+}
+
+/* --- Responsive: მობილური (375px და 320px) --- */
+@media (max-width: 768px) {
+  h1 { font-size: 26px; }
+  h2 { font-size: 22px; }
+
+  .header-inner {
+    flex-direction: column;
+    gap: 14px;
+    text-align: center;
+    padding: 20px 16px;
+  }
+
+  .brand-name {
+    font-size: 28px;
+  }
+
+  .header-info {
+    text-align: center;
+    gap: 4px;
+    font-size: 12px;
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .navbar-links, .navbar-cta {
+    display: none;
+  }
+
+  .navbar-burger {
+    display: flex;
+    margin-left: auto;
+  }
+
+  .navbar-mobile {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding-top: 12px;
+    gap: 14px;
+  }
+
+  .navbar-mobile a {
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 16px;
+    padding: 6px 0;
+    border-bottom: 1px solid var(--cream-dark);
+  }
+
+  .hero, .about, .values, .features {
+    grid-template-columns: 1fr;
+  }
+
+  .hero img, .about img {
+    height: 240px;
+  }
+
+  .popular ul {
+    grid-template-columns: 1fr;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .contact {
+    grid-template-columns: 1fr;
+    padding-top: 16px;
+  }
+
+  .contact-info, .footer-col {
+    overflow-wrap: break-word;
+    min-width: 0;
+  }
+
+  .footer {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
